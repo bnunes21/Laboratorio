@@ -1,0 +1,58 @@
+package model.dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+import model.enums.Perfil;
+import model.vo.MedicoVO;
+import model.vo.PacienteVO;
+import model.vo.UsuarioVO;
+
+public class MedicoDAO {
+	
+	public MedicoVO cadastrar(MedicoVO medicoVO, Connection conn) {
+		String query = "INSERT INTO paciente (idmedico, crm, especialidade) " + "VALUES(?,?, ?)";		
+		PreparedStatement pstmt = Banco.getPreparedStatement(conn, query);
+		
+		
+		try {
+			pstmt.setInt(1, medicoVO.getIdUsuario());
+			pstmt.setString(2, medicoVO.getCrm());
+			pstmt.setString(3, medicoVO.getEspecialidade());
+			pstmt.execute();
+		}catch (SQLException erro) {
+			erro.printStackTrace();
+			System.out.println("Erro ao executar a query do método cadastrar paciente!");
+			System.out.println("Erro: " +erro.getMessage());
+		}
+		
+		return medicoVO;
+	}
+	
+	public boolean verificarExistenciaUsuarioPorCpf(MedicoVO medicoVO, Connection conn) {
+		Statement stmt = Banco.getStatement(conn);
+		ResultSet resultado = null;
+		boolean retorno = false;
+		
+		String query = "SELECT cpf FROM usuario WHERE cpf = '" + medicoVO.getCpf()+"'";
+		
+		try {
+			resultado = stmt.executeQuery(query);
+			if(resultado.next()) {
+				retorno = true; 
+			}
+		} catch(SQLException erro) {
+			System.out.println("Erro ao executar a query do método que verifica se o usuário já existe na base de dados. ");
+			System.out.println("Erro: " + erro.getMessage());
+		}
+		
+		
+		return retorno;
+	}
+
+}
+
+

@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+C:\Users\Nunes\Desktop\Faculdade ADS\laboratorio\Back-end\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3682568073.index
+446005371.index
+1959146910.index
+3153138115.index
+3399510934.index
+3021868504.index

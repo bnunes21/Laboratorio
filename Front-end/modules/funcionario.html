@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Análises Laboratoriais</title>
+    <link rel="icon" href="data:,">
+
+    <link rel="stylesheet" href="../css/basico.css">
+    <link rel="stylesheet" href="../css/funcionario.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <a href="../index.html">
+                <img class="img_logo" src="../img/logo.jpg" alt="Logo da Empresa">
+            </a>
+            <h2 class="marca">LabSec</h2>
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="funcionario.html">Principal</a></li>
+                <li><a href="../modules/perfil-funcionario.html">Perfil</a></li>
+                <li><a href="../index.html">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+       
+        <div class="formulario">
+            <div class="grupo-requisicao">
+                <label for="numeroPedido">Número da Requisição:</label> 
+                <input type="number" id="numeroPedido">
+
+                <button id="pesquisar" class="botao">Pesquisar</button>
+                <button id="limpar_tela" class="botao">Limpar</button>
+                <button id="exibir" class="botao">Ocultar</button>
+            </div>
+        </div>
+
+ 
+
+        <div class="principal">
+
+            <div id="secaocadastro" class="formulario">
+
+                <h3>Cadastro de Exame</h3>
+
+                <form id="formulario">
+
+                    <div class="grid-form">
+
+                        <div>
+                            <label for="idPaciente">ID Paciente:</label>
+                            <input type="number" id="idPaciente">
+                        </div>
+
+                        <div>
+                            <label for="idMedico">ID Médico:</label>
+                            <input type="number" id="idMedico">
+                        </div>
+
+                        <div>
+                            <label for="idTipoExame">ID Tipo Exame:</label>
+                            <input type="number" id="idTipoExame">
+                        </div>
+
+                        <div>
+                            <label for="dataExame">Data do Exame:</label>
+                            <input type="date" id="dataExame">
+                        </div>
+
+                        <div class="espaco-grande">
+                            <label for="observacoes">Observações:</label>
+                            <input type="text" id="observacoes">
+                        </div>
+
+                        <div>
+                            <label for="statusLaudo">Status do Laudo:</label>
+                            <input type="text" id="statusLaudo" value="PENDENTE" disabled>
+                        </div>
+
+                        <div>
+                            <label for="idLaudo">ID Laudo:</label>
+                            <input type="number" id="idLaudo" disabled>
+                        </div>
+
+                        <div>
+                            <label for="dataLaudo">Data do Laudo:</label>
+                            <input type="date" id="dataLaudo" >
+                        </div>
+
+                        <div class="espaco-grande">
+                            <label>Arquivo:</label>
+                            
+                            <div class="upload">
+                                <input type="file" id="arquivoLaudo" accept="application/pdf" hidden>
+                               
+                                <label for="arquivoLaudo" class="botao" style="color:white; white-space:nowrap;">Selecionar Arquivo</label>
+                                
+                                <span id="nome-arquivo">Nenhum arquivo selecionado</span>
+                            </div>
+                        </div>
+
+                    </div>
+    
+                    <div class="botoes-centro">
+                        <button id="gravar" type="button" class="botao">Gravar</button>
+                        <button id="limpar" type="button" class="botao">Limpar</button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    
+                <section class="formulario">
+
+            <h3>Lista de Exames da Requisição</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID EXAME</th>
+                        <th>PACIENTE</th>
+                        <th>MÉDICO</th>
+                        <th>NOME DO EXAME</th>
+                        <th>OBSERVAÇÕES</th>
+                        <th>DATA EXAME</th>
+                        <th>STATUS</th>
+                        <th>ID LAUDO</th>
+                        <th>DATA LAUDO</th>
+                        <th>AÇÕES</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tbody"></tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+    
+    <script src="../js/exame-core.js" ></script>
+    <script src="../js/laudo-exame.js" ></script>
+  
+
+</body>
+</html>

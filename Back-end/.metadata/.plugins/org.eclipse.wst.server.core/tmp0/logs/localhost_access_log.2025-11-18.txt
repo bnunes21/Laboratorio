@@ -1,0 +1,14 @@
+127.0.0.1 - - [18/Nov/2025:15:51:41 -0300] "GET / HTTP/1.1" 404 763
+127.0.0.1 - - [18/Nov/2025:15:52:37 -0300] "OPTIONS /laboratorio/rest/paciente/cadastrar HTTP/1.1" 404 694
+127.0.0.1 - - [18/Nov/2025:15:52:52 -0300] "OPTIONS /laboratorio/rest/paciente/cadastrar HTTP/1.1" 404 694
+127.0.0.1 - - [18/Nov/2025:15:53:16 -0300] "OPTIONS /laboratorio/rest/paciente/cadastrar HTTP/1.1" 404 694
+127.0.0.1 - - [18/Nov/2025:15:53:19 -0300] "OPTIONS /laboratorio/rest/paciente/cadastrar HTTP/1.1" 404 694
+127.0.0.1 - - [18/Nov/2025:15:53:39 -0300] "GET / HTTP/1.1" 404 763
+127.0.0.1 - - [18/Nov/2025:15:53:56 -0300] "OPTIONS /laboratorio/rest/paciente/cadastrar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025:15:53:57 -0300] "POST /laboratorio/rest/paciente/cadastrar HTTP/1.1" 200 190
+127.0.0.1 - - [18/Nov/2025:15:54:22 -0300] "OPTIONS /laboratorio/rest/usuario/logar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025:15:54:22 -0300] "POST /laboratorio/rest/usuario/logar HTTP/1.1" 200 113
+127.0.0.1 - - [18/Nov/2025:15:55:57 -0300] "POST /laboratorio/rest/usuario/logar HTTP/1.1" 200 15
+127.0.0.1 - - [18/Nov/2025:15:56:27 -0300] "POST /laboratorio/rest/paciente/cadastrar HTTP/1.1" 200 183
+127.0.0.1 - - [18/Nov/2025:15:58:28 -0300] "POST /laboratorio/rest/usuario/logar HTTP/1.1" 200 105
+127.0.0.1 - - [18/Nov/2025:16:02:09 -0300] "POST /laboratorio/rest/usuario/logar HTTP/1.1" 200 105
